@@ -477,3 +477,9 @@ The LLM returns structured JSON with four independent dimension scores. This mak
 - [ ] PDF report export after each interview session
 - [ ] PostgreSQL support for multi-user production deployment
 - [ ] Webhook-triggered model warm-up on container start
+
+---
+
+## Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a pull request with improvements, bug fixes, or new company interview profiles.
